@@ -1,0 +1,10 @@
+@font-face {
+  font-family: 'RetroFont';
+  src: url('./FSEX302.ttf') format('truetype');
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: 'RetroFont', monospace;
+}
